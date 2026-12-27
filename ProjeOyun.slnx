@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProjeOyun.Business/ProjeOyun.Business.csproj" />
+  <Project Path="ProjeOyun.Entities/ProjeOyun.Entities.csproj" />
+  <Project Path="ProjeOyun/ProjeOyun.csproj" />
+</Solution>
